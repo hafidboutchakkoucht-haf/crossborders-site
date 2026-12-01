@@ -139,6 +139,33 @@ html.js .rv.in{opacity:1;transform:none}
 .gal img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
 .gal figure:hover img{transform:scale(1.05)}
 .swipe{display:none;font-size:.78rem;color:var(--muted);margin-top:12px}
+/* Carrousel des projets */
+.cz{display:grid;grid-template-columns:minmax(0,1.15fr) auto minmax(0,1fr);gap:40px;align-items:center}
+.cz-stage{position:relative;height:clamp(420px,52vw,600px);perspective:1200px;overflow:hidden}
+.cz-f{position:absolute;left:0;right:0;top:50%;margin:0;height:62%;overflow:hidden;border-radius:6px;background:var(--tint);transition:transform .7s cubic-bezier(.2,.7,.2,1),opacity .7s,filter .7s;cursor:pointer;box-shadow:0 18px 40px -22px rgba(11,14,28,.45)}
+.cz-f img{width:100%;height:100%;object-fit:cover;display:block}
+.cz-f[data-pos="0"]{transform:translateY(-50%) scale(1);opacity:1;z-index:3;cursor:default}
+.cz-f[data-pos="-1"]{transform:translateY(-118%) rotateX(28deg) scale(.78);opacity:.45;filter:grayscale(1);z-index:2}
+.cz-f[data-pos="1"]{transform:translateY(18%) rotateX(-28deg) scale(.78);opacity:.45;filter:grayscale(1);z-index:2}
+.cz-f[data-pos="hide"]{transform:translateY(-50%) scale(.6);opacity:0;z-index:1;pointer-events:none}
+.cz-tile{width:100%;height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:28px;background:var(--blue);color:var(--on-blue)}
+.cz-tile.n{background:var(--night);color:var(--on-night)}.cz-tile.t{background:var(--gold);color:#201600}
+.cz-tile span{font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;opacity:.85}
+.cz-tile b{font-family:var(--serif);font-weight:500;font-style:italic;font-size:clamp(2.4rem,5vw,4rem);line-height:.95}
+.cz-nav{display:flex;flex-direction:column;gap:12px;position:relative;z-index:5}
+.cz-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--ink);background:transparent;color:var(--ink);font-size:1.1rem;cursor:pointer;transition:background .25s,color .25s}
+.cz-nav button:hover{background:var(--ink);color:var(--paper)}
+.cz-p{display:grid;gap:14px;align-content:start;animation:czin .55s cubic-bezier(.2,.7,.2,1)}
+@keyframes czin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.cz-k{color:var(--accent)}
+.cz-p h3{font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.04}
+.cz-p p{color:var(--muted);max-width:34rem}
+.cz-st{display:flex;flex-wrap:wrap;gap:12px 40px;margin:6px 0 8px}
+.cz-st dt{font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.cz-st dd{margin:2px 0 0;font-family:var(--serif);font-size:1.45rem;color:var(--gold)}
+.cz-p .btn{justify-self:start}
+@media (max-width:860px){.cz{grid-template-columns:1fr;gap:20px}.cz-stage{height:clamp(300px,90vw,440px)}.cz-nav{flex-direction:row;justify-content:center}.cz-nav button:first-child::after{content:""}}
+@media (prefers-reduced-motion:reduce){.cz-f,.cz-p{transition:none;animation:none}}
 /* Manifeste */
 .manifest{display:grid;grid-template-columns:7fr 5fr;gap:72px}
 .manifest>*{min-width:0}
@@ -531,43 +558,10 @@ details.more{margin-top:8px}details.more summary{cursor:pointer;font-weight:600;
   <div class="wrap">
     <div class="index"><b>04</b><span class="label">Projets</span></div>
     <div class="head"><h2 class="h2">Des projets européens, <i>ancrés</i> dans le territoire.</h2><p class="lead">Nos actions sont cofinancées par le programme Erasmus+ de l'Union européenne et menées avec des partenaires dans plusieurs pays.</p></div>
-    <div class="cases">
-      <article class="case lg">
-        <div class="ph"><img src="img/hambourg-attestations.jpg" alt="Participants montrant leurs attestations devant la banderole d'Ayedara, à Hambourg" style="object-position:50% 40%"></div>
-        <div class="row label"><span>Avec Ayedara e.V. · Hambourg</span><em>Juillet 2026</em></div>
-        <h3>Rencontre internationale de jeunes à Hambourg</h3>
-        <p>Dans le prolongement de notre coopération franco-allemande, des jeunes venus de plusieurs pays européens ont travaillé ensemble : présentation des associations, ateliers sur le fair-play et le respect dans le sport, soirée interculturelle autour des cuisines italienne, hongroise et turque, puis remise des attestations.</p>
-      </article>
-      <article class="case sm">
-        <div class="ph tile n"><span>Erasmus+ Jeunesse</span><b>Rezé</b></div>
-        <div class="row label"><span>Erasmus+ Jeunesse · Rezé</span><em>22–30 mars 2026</em></div>
-        <h3>Inclusion socio-économique des femmes en milieu rural</h3>
-        <p>Hongrie, Allemagne, Italie, Turquie et France réunies à Rezé. Sept jeunes rezéennes impliquées dans les ateliers et les activités interculturelles.</p>
-      </article>
-      <article class="case sm" style="margin-top:0">
-        <div class="ph tile g"><span>Erasmus+ Sport</span><b>Fuente de Piedra</b></div>
-        <div class="row label"><span>Erasmus+ Sport · Espagne, Pays basque</span><em>Réalisé</em></div>
-        <h3>TGS4Inclusion</h3>
-        <p>Jeux traditionnels et sport au service de l'inclusion : des jeunes d'origines diverses se rencontrent, avec une formation de formateurs à Fuente de Piedra.</p>
-      </article>
-      <article class="case lg">
-        <div class="ph tile"><span>Erasmus+ KA2</span><b>Arad</b></div>
-        <div class="row label"><span>Erasmus+ KA2 · Arad, Roumanie</span><em>Réalisé</em></div>
-        <h3>ECOBRUB</h3>
-        <p>« Entrepreneurial Countryside to Boost Rural Businesses » : une initiative écologique et économique pour le développement durable des communautés rurales.</p>
-      </article>
-      <article class="case">
-        <div class="ph tile t"><span>Erasmus+ Jeunesse</span><b>Rezé</b></div>
-        <div class="row label"><span>Erasmus+ Jeunesse · Rezé</span><em>22–30 juin 2025</em></div>
-        <h3>Jeunes : développez votre esprit d'entreprise en milieu rural !</h3>
-        <p>Un échange de jeunes validé par l'Agence Erasmus+ France Jeunesse &amp; Sport. Dix jeunes rezéens formés au leadership, à la communication interculturelle et à la gestion de projet.</p>
-      </article>
-      <article class="case">
-        <div class="ph tile n"><span>Accès aux droits</span><b>Rezé · Hambourg</b></div>
-        <div class="row label"><span>Ayedara · Consulat du Maroc · Ville de Rezé</span><em>En cours</em></div>
-        <h3>Femmes issues de l'immigration : accès aux droits et inclusion sociale</h3>
-        <p>Ateliers d'information sur les droits, formations en français, en numérique et en entrepreneuriat, groupes d'entraide et forums avec les institutions locales.</p>
-      </article>
+    <div class="cz" id="cz" role="region" aria-roledescription="carrousel" aria-label="Nos projets">
+      <div class="cz-stage" id="cz-stage"><figure class="cz-f" data-i="0" aria-hidden="false"><img src="img/hambourg-attestations.jpg" alt="Remise des attestations aux participants, devant la banderole d'Ayedara" style="object-position:50% 40%" loading="lazy"></figure><figure class="cz-f" data-i="1" aria-hidden="true"><img src="img/reze-2026-09.jpg" alt="Participants présentant leur proposition de valeur sur un tableau" style="object-position:50% 45%" loading="lazy"></figure><figure class="cz-f" data-i="2" aria-hidden="true"><img src="img/malaga-tgs4inclusion.jpg" alt="Participants du projet TGS4Inclusion à Málaga, avec les banderoles du projet, d'Entrejuegos et le drapeau européen" style="object-position:50% 50%" loading="lazy"></figure><figure class="cz-f" data-i="3" aria-hidden="true"><div class="cz-tile "><span>Erasmus+ KA2</span><b>Arad</b></div></figure><figure class="cz-f" data-i="4" aria-hidden="true"><div class="cz-tile t"><span>Erasmus+ Jeunesse</span><b>Rezé</b></div></figure><figure class="cz-f" data-i="5" aria-hidden="true"><div class="cz-tile n"><span>Accès aux droits</span><b>Rezé · Hambourg</b></div></figure></div>
+      <div class="cz-nav"><button type="button" id="cz-up" aria-label="Projet précédent">↑</button><button type="button" id="cz-down" aria-label="Projet suivant">↓</button></div>
+      <div class="cz-panel" aria-live="polite"><article class="cz-p" data-i="0"><span class="label cz-k">Avec Ayedara e.V. · 01/06</span><h3>Rencontre internationale de jeunes à Hambourg</h3><p>Des jeunes de plusieurs pays européens ont présenté leurs associations, travaillé le fair-play et le respect dans le sport, partagé une soirée interculturelle, puis reçu leurs attestations.</p><dl class="cz-st"><div><dt>Lieu</dt><dd>Hambourg</dd></div><div><dt>Date</dt><dd>Juillet 2026</dd></div></dl><a class="btn small" href="#galerie">Voir les photos</a></article><article class="cz-p" data-i="1" hidden><span class="label cz-k">Erasmus+ Jeunesse · 02/06</span><h3>Inclusion socio-économique des femmes en milieu rural</h3><p>Hongrie, Allemagne, Italie, Turquie et France réunies à Rezé : ateliers, prototypes d'entreprise et activités interculturelles, avec sept jeunes rezéennes.</p><dl class="cz-st"><div><dt>Lieu</dt><dd>Rezé</dd></div><div><dt>Date</dt><dd>22–30 mars 2026</dd></div></dl><a class="btn small" href="#galerie">Voir les photos</a></article><article class="cz-p" data-i="2" hidden><span class="label cz-k">Erasmus+ Sport · 03/06</span><h3>TGS4Inclusion</h3><p>Les jeux traditionnels et le sport au service de l'inclusion : des jeunes d'origines diverses se rencontrent, avec nos partenaires espagnols d'Entrejuegos.</p><dl class="cz-st"><div><dt>Lieu</dt><dd>Málaga</dd></div><div><dt>Thème</dt><dd>Jeux traditionnels</dd></div></dl><a class="btn small" href="#galerie">Voir les photos</a></article><article class="cz-p" data-i="3" hidden><span class="label cz-k">Erasmus+ KA2 · 04/06</span><h3>ECOBRUB</h3><p>« Entrepreneurial Countryside to Boost Rural Businesses » : une initiative écologique et économique pour le développement durable des communautés rurales.</p><dl class="cz-st"><div><dt>Lieu</dt><dd>Arad, Roumanie</dd></div><div><dt>Statut</dt><dd>Réalisé</dd></div></dl></article><article class="cz-p" data-i="4" hidden><span class="label cz-k">Erasmus+ Jeunesse · 05/06</span><h3>Jeunes : développez votre esprit d'entreprise en milieu rural !</h3><p>Un échange de jeunes validé par l'Agence Erasmus+ France Jeunesse &amp; Sport. Dix jeunes rezéens formés au leadership, à la communication interculturelle et à la gestion de projet.</p><dl class="cz-st"><div><dt>Lieu</dt><dd>Rezé</dd></div><div><dt>Date</dt><dd>22–30 juin 2025</dd></div></dl></article><article class="cz-p" data-i="5" hidden><span class="label cz-k">Accès aux droits · 06/06</span><h3>Femmes issues de l'immigration : accès aux droits et inclusion sociale</h3><p>Ateliers d'information sur les droits, formations en français, en numérique et en entrepreneuriat, groupes d'entraide et forums avec les institutions locales.</p><dl class="cz-st"><div><dt>Partenaires</dt><dd>Ayedara · Ville de Rezé</dd></div><div><dt>Statut</dt><dd>En cours</dd></div></dl><a class="btn small" href="#contact">Nous contacter</a></article></div>
     </div>
   </div>
 </section>
@@ -795,7 +789,8 @@ els.forEach(function(e){io.observe(e)});})();
    p = clé du projet (voir PROJETS). */
 var PROJETS={
   reze26:{nom:"Femmes en milieu rural",annee:"2026",lieu:"Rezé",date:"Mars 2026"},
-  hamb26:{nom:"Rencontre internationale de jeunes",annee:"2026",lieu:"Hambourg",date:"Juillet 2026"}
+  hamb26:{nom:"Rencontre internationale de jeunes",annee:"2026",lieu:"Hambourg",date:"Juillet 2026"},
+  tgs:{nom:"TGS4Inclusion",annee:"",lieu:"Málaga",date:""}
 };
 var PHOTOS=[
   {src:"img/reze-2026-07.jpg",p:"reze26",t:"Prototype d'entreprise : le recyclage textile",ar:"3/4"},
@@ -816,7 +811,8 @@ var PHOTOS=[
   {src:"img/hambourg-soiree-hongrie.jpg",p:"hamb26",t:"Soirée interculturelle : la Hongrie",ar:"4/3"},
   {src:"img/hambourg-atelier-respect.jpg",p:"hamb26",t:"Atelier : respecter les joueurs sur le terrain",ar:"3/4"},
   {src:"img/hambourg-attestations.jpg",p:"hamb26",t:"La remise des attestations",ar:"3/4"},
-  {src:"img/hambourg-equipe.jpg",p:"hamb26",t:"L'équipe d'accueil avec Ayedara e.V.",ar:"4/3"}
+  {src:"img/hambourg-equipe.jpg",p:"hamb26",t:"L'équipe d'accueil avec Ayedara e.V.",ar:"4/3"},
+  {src:"img/malaga-tgs4inclusion.jpg",p:"tgs",t:"Les participants de TGS4Inclusion avec Entrejuegos",ar:"16/7"}
 ];
 var VIDEOS=[
   {src:"videos/activites/reze-2026-clip.mp4",poster:"videos/activites/reze-2026-clip.jpg",p:"reze26",t:"Le clip du projet",d:"Les participants présentent l'échange, pancarte à la main.",du:"0:45",w:9/16},
@@ -830,10 +826,10 @@ var AVIS=[
 (function(){
 var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function esc(x){return String(x).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function tag(p){var P=PROJETS[p];return P.annee+' · '+P.lieu}
+function tag(p){var P=PROJETS[p];return P.annee?P.annee+' · '+P.lieu:P.lieu}
 /* ---- filtres + cascade ---- */
 var cur='all',F=document.getElementById('m-filters'),C=document.getElementById('m-cascade');
-function filters(){var keys=Object.keys(PROJETS);F.innerHTML=['all'].concat(keys).map(function(k){var n=k==='all'?PHOTOS.length:PHOTOS.filter(function(x){return x.p===k}).length;var l=k==='all'?'Tous les projets':PROJETS[k].lieu+' '+PROJETS[k].annee+' · '+PROJETS[k].nom;return '<button type="button" data-k="'+k+'" aria-pressed="'+(k===cur)+'">'+esc(l)+'<small>'+n+'</small></button>'}).join('');
+function filters(){var keys=Object.keys(PROJETS);F.innerHTML=['all'].concat(keys).map(function(k){var n=k==='all'?PHOTOS.length:PHOTOS.filter(function(x){return x.p===k}).length;var l=k==='all'?'Tous les projets':PROJETS[k].lieu+(PROJETS[k].annee?' '+PROJETS[k].annee:'')+' · '+PROJETS[k].nom;return '<button type="button" data-k="'+k+'" aria-pressed="'+(k===cur)+'">'+esc(l)+'<small>'+n+'</small></button>'}).join('');
   [].forEach.call(F.querySelectorAll('button'),function(b){b.onclick=function(){cur=b.dataset.k;filters();cascade()}})}
 function card(x,i,dup){var P=PROJETS[x.p];return '<figure class="ph" style="--ar:'+x.ar+'"'+(dup?' aria-hidden="true"':'')+'><button type="button" data-i="'+i+'"'+(dup?' tabindex="-1"':'')+' aria-label="Agrandir : '+esc(x.t)+'"><img src="'+x.src+'" alt="'+esc(x.t)+'" loading="lazy" decoding="async"></button><figcaption><b>'+esc(tag(x.p))+'</b><span>'+esc(x.t)+'</span><small>'+esc(P.nom)+'</small></figcaption></figure>'}
 var list=[];
@@ -871,6 +867,17 @@ document.getElementById('r-prev').onclick=function(){slide(-1)};document.getElem
 (function(){var g=document.getElementById("gstars");if(!g)return;var s="";for(var i=0;i<12;i++){var a=i*Math.PI/6,cx=405+180*Math.sin(a),cy=270-180*Math.cos(a),pts=[];for(var k=0;k<10;k++){var b=-Math.PI/2+k*Math.PI/5,r=k%2?11.5:30;pts.push((cx+r*Math.cos(b)).toFixed(1)+","+(cy+r*Math.sin(b)).toFixed(1))}s+='<polygon fill="#ffcc00" points="'+pts.join(" ")+'"/>'}g.innerHTML=s})();
 lastCols=innerWidth<=980?2:3;filters();cascade();
 })();
+
+/* Carrousel des projets */
+(function(){var st=document.getElementById('cz-stage');if(!st)return;var F=[].slice.call(st.querySelectorAll('.cz-f')),P=[].slice.call(document.querySelectorAll('.cz-p')),n=F.length,cur=0,timer;
+function go(k){cur=(k+n)%n;F.forEach(function(f,i){var d=(i-cur+n)%n;if(d>n/2)d-=n;f.dataset.pos=(d>=-1&&d<=1)?String(d):'hide';f.setAttribute('aria-hidden',d===0?'false':'true')});P.forEach(function(p,i){p.hidden=i!==cur})}
+document.getElementById('cz-up').addEventListener('click',function(){go(cur-1);stop()});
+document.getElementById('cz-down').addEventListener('click',function(){go(cur+1);stop()});
+F.forEach(function(f,i){f.addEventListener('click',function(){if(i!==cur){go(i);stop()}})});
+document.getElementById('cz').addEventListener('keydown',function(e){if(e.key==='ArrowDown'||e.key==='ArrowRight'){go(cur+1);stop()}if(e.key==='ArrowUp'||e.key==='ArrowLeft'){go(cur-1);stop()}});
+var y0=null;st.addEventListener('touchstart',function(e){y0=e.touches[0].clientY},{passive:true});st.addEventListener('touchend',function(e){if(y0===null)return;var dy=e.changedTouches[0].clientY-y0;if(Math.abs(dy)>40){go(cur+(dy<0?1:-1));stop()}y0=null});
+function stop(){clearInterval(timer)}
+go(0);if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(function(){go(cur+1)},6000);})();
 </script>
 
 </body>

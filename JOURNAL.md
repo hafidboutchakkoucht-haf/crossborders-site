@@ -2,6 +2,11 @@
 
 Entrées les plus récentes en haut. Chaque conversation ajoute une entrée à la fin de son travail.
 
+## 2026-12-01 — Carrousel des projets et photo de Málaga
+- Rubrique Projets : la grille est remplacée par un carrousel vertical (photo centrale, projets voisins en aperçu, flèches ↑ ↓, défilement automatique toutes les 6 s, glisser au doigt), sur le modèle fourni par le président.
+- Photo de Málaga (TGS4Inclusion, avec Entrejuegos) ajoutée au projet TGS4Inclusion et à la cascade de photos (projet « tgs », année non précisée).
+- Communiqué de décembre : validé par le président, mais le brouillon de la tâche mensuelle n'était pas accessible depuis cette conversation ; à publier dès réception du texte.
+
 ## 2026-11-28 — Kit officiel de l'association
 - Kit d'identité (logos, charte graphique, papier à en-tête, modèle PowerPoint, signature e-mail, visuels réseaux sociaux) préparé à partir du logo convenu par le président (version en dégradés, image fournie).
 - Ajout de `brand/signature-email.png`, appelé par la signature e-mail du kit : ne pas le renommer ni le supprimer.
