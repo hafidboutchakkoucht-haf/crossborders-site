@@ -2,6 +2,10 @@
 
 Entrées les plus récentes en haut. Chaque conversation ajoute une entrée à la fin de son travail.
 
+## 2026-12-01 — Communiqué de décembre 2026
+- Communiqué « L'Europe expliquée en une minute » (série Erasmus+ décrypté) validé par le président et publié.
+- Temps forts : ajout de « Novembre 2026 · En ligne — Erasmus+ décrypté » ; les « Rencontres féminines » passent dans la liste repliable pour garder 3 actions visibles.
+
 ## 2026-12-01 — Carrousel des projets et photo de Málaga
 - Rubrique Projets : la grille est remplacée par un carrousel vertical (photo centrale, projets voisins en aperçu, flèches ↑ ↓, défilement automatique toutes les 6 s, glisser au doigt), sur le modèle fourni par le président.
 - Photo de Málaga (TGS4Inclusion, avec Entrejuegos) ajoutée au projet TGS4Inclusion et à la cascade de photos (projet « tgs », année non précisée).
