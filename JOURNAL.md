@@ -2,6 +2,10 @@
 
 Entrées les plus récentes en haut. Chaque conversation ajoute une entrée à la fin de son travail.
 
+## 2026-12-03 — Photos de Rezé, juin 2025
+- 13 photos de l'échange « Jeunes : développez votre esprit d'entreprise en milieu rural ! » (Rezé, juin 2025) : la première illustre ce projet dans le carrousel (à la place de l'aplat de couleur), toutes sont dans la cascade « En images » (projet « reze25 »), chacune avec sa légende.
+- Rattachement déduit du contenu des photos (banderole Cross Borders à Rezé, atelier « Mapping local needs », idées d'entrepreneuriat rural, tenue d'été) ; doublons écartés.
+
 ## 2026-12-01 — Communiqué de décembre 2026
 - Communiqué « L'Europe expliquée en une minute » (série Erasmus+ décrypté) validé par le président et publié.
 - Temps forts : ajout de « Novembre 2026 · En ligne — Erasmus+ décrypté » ; les « Rencontres féminines » passent dans la liste repliable pour garder 3 actions visibles.
@@ -43,4 +47,4 @@ Entrées les plus récentes en haut. Chaque conversation ajoute une entrée à l
 - Médiathèque : cascade de photos, reportages vidéo, témoignages, musée virtuel en 3D.
 
 ## À faire
-- Photos réelles pour les projets qui n'ont qu'un aplat de couleur (Fuente de Piedra, Arad, Rezé 2025, Rezé · Hambourg).
+- Photos réelles pour les projets qui n'ont qu'un aplat de couleur (Arad, Rezé · Hambourg).
