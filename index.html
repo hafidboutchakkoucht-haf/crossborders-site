@@ -368,6 +368,20 @@ html.js .rv.in{opacity:1;transform:none}
 .pt ul{list-style:none;margin:0;padding:0}
 .pt li{padding-block:12px;border-top:1px solid var(--rule);font-size:.97rem}
 
+/* Bande des partenaires */
+.pband{position:relative;overflow:hidden;margin:0 0 56px;padding-block:6px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.pband-t{display:flex;gap:20px;width:max-content;animation:pband 46s linear infinite}
+.pband:hover .pband-t,.pband:focus-within .pband-t{animation-play-state:paused}
+.pband ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+.pband li{display:flex;align-items:center;gap:16px;background:#fff;color:#0d1020;border:1px solid var(--rule);border-radius:14px;padding:14px 22px 14px 14px;min-width:0;white-space:nowrap}
+.pband img{height:72px;width:auto;max-width:150px;object-fit:contain;display:block}
+.pband li.ue img{max-width:250px;height:56px}
+.pband b{display:block;font-family:var(--serif);font-size:1.22rem;font-weight:600;line-height:1.15}
+.pband span{display:block;margin-top:4px;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#1b2ee0}
+@keyframes pband{to{transform:translateX(calc(-50% - 10px))}}
+@media (max-width:640px){.pband img{height:54px;max-width:110px}.pband li.ue img{height:42px;max-width:190px}.pband b{font-size:1.05rem}.pband li{padding:10px 16px 10px 10px}}
+@media (prefers-reduced-motion:reduce){.pband{-webkit-mask-image:none;mask-image:none}.pband-t{animation:none;width:auto}.pband ul{flex-wrap:wrap}.pband ul[aria-hidden]{display:none}.pband li{white-space:normal}}
+
 /* Rejoindre */
 .join{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--rule);background:var(--surface)}
 .join article{padding:36px;display:grid;gap:14px;align-content:start;min-width:0}
@@ -685,10 +699,11 @@ details.more{margin-top:8px}details.more summary{cursor:pointer;font-weight:600;
   <div class="wrap">
     <div class="index"><b>11</b><span class="label">Partenaires</span></div>
     <div class="head"><h2 class="h2">Un réseau en Europe <i>et au Maroc.</i></h2><p class="lead">Associations, collectivités et institutions qui partagent la même exigence d'inclusion.</p></div>
+    <div class="pband"><div class="pband-t"><ul aria-label="Nos partenaires"><li><img src="brand/partenaires/ayedara.png" alt="Logo Ayedara e.V."><div><b>Ayedara e.V.</b><span>Allemagne · Hambourg</span></div></li><li><img src="brand/partenaires/anka.png" alt="Logo ANKA Gençlik Derneği"><div><b>ANKA Gençlik Derneği</b><span>Turquie</span></div></li><li><img src="brand/partenaires/disso.png" alt="Logo DISSO"><div><b>DISSO</b><span>Italie</span></div></li><li><img src="brand/partenaires/sahel-vision-deutschland.png" alt="Logo Sahel Vision Deutschland e.V."><div><b>Sahel Vision Deutschland e.V.</b><span>Allemagne</span></div></li><li><img src="brand/partenaires/gile-foundation.png" alt="Logo GiLE Foundation"><div><b>GiLE Foundation</b><span>Hongrie</span></div></li><li class="ue"><img src="brand/partenaires/cofinance-ue.png" alt="Logo Programme Erasmus+"><div><b>Programme Erasmus+</b><span>Union européenne</span></div></li></ul><ul aria-hidden="true"><li><img src="brand/partenaires/ayedara.png" alt=""><div><b>Ayedara e.V.</b><span>Allemagne · Hambourg</span></div></li><li><img src="brand/partenaires/anka.png" alt=""><div><b>ANKA Gençlik Derneği</b><span>Turquie</span></div></li><li><img src="brand/partenaires/disso.png" alt=""><div><b>DISSO</b><span>Italie</span></div></li><li><img src="brand/partenaires/sahel-vision-deutschland.png" alt=""><div><b>Sahel Vision Deutschland e.V.</b><span>Allemagne</span></div></li><li><img src="brand/partenaires/gile-foundation.png" alt=""><div><b>GiLE Foundation</b><span>Hongrie</span></div></li><li class="ue"><img src="brand/partenaires/cofinance-ue.png" alt=""><div><b>Programme Erasmus+</b><span>Union européenne</span></div></li></ul></div></div>
     <div class="pt">
       <div><h3>Institutions</h3><ul><li>Programme Erasmus+ de l'Union européenne</li><li>Agence Erasmus+ France Jeunesse &amp; Sport</li><li>Office franco-allemand pour la Jeunesse</li><li>Ville de Rezé</li><li>Consulat du Maroc</li></ul></div>
       <div><h3>Territoires</h3><ul><li>Hendaye et le Pays basque</li><li>Braga, Portugal</li><li>Arad, Roumanie</li><li>Hambourg, Allemagne</li><li>Miremont et Toulouse, France</li></ul></div>
-      <div><h3>Réseau associatif</h3><ul><li>Ayedara, Allemagne</li><li>Maison de l'Europe à Nantes</li><li>Partenaires en Hongrie, Italie et Turquie</li><li>Associations de Rezé</li><li>Partenaires espagnols</li></ul></div>
+      <div><h3>Réseau associatif</h3><ul><li>Ayedara e.V. et Sahel Vision Deutschland e.V., Allemagne</li><li>ANKA Gençlik Derneği, Turquie</li><li>DISSO, Italie</li><li>GiLE Foundation, Hongrie</li><li>Maison de l'Europe à Nantes</li><li>Associations de Rezé</li><li>Partenaires espagnols</li></ul></div>
     </div>
   </div>
 </section>
@@ -815,6 +830,13 @@ var PHOTOS=[
   {src:"img/reze-2026-04.jpg",p:"reze26",t:"Présentation du futur hub numérique",ar:"3/4"},
   {src:"img/hambourg-groupe.jpg",p:"hamb26",t:"La délégation italienne",ar:"16/9"},
   {src:"img/reze-2026-05.jpg",p:"reze26",t:"Accueil des participants",ar:"3/4"},
+  {src:"img/reze-2026-15.jpg",p:"reze26",t:"Soirée interculturelle : le stand de la délégation turque",ar:"3/4"},
+  {src:"img/reze-2026-13.jpg",p:"reze26",t:"Traversée de la Loire en navette fluviale",ar:"16/9"},
+  {src:"img/reze-2026-16.jpg",p:"reze26",t:"Soirée interculturelle : les douceurs de chaque délégation",ar:"9/16"},
+  {src:"img/reze-2026-12.jpg",p:"reze26",t:"Visite des Machines de l'île, à Nantes",ar:"16/9"},
+  {src:"img/reze-2026-11.jpg",p:"reze26",t:"Pause galettes lors d'un événement local à Rezé",ar:"16/9"},
+  {src:"img/reze-2026-17.jpg",p:"reze26",t:"Discussions entre participants pendant la soirée",ar:"9/16"},
+  {src:"img/reze-2026-14.jpg",p:"reze26",t:"Sur la Loire, entre Nantes et Rezé",ar:"16/9"},
   {src:"img/hambourg-soiree-hongrie.jpg",p:"hamb26",t:"Soirée interculturelle : la Hongrie",ar:"4/3"},
   {src:"img/hambourg-atelier-respect.jpg",p:"hamb26",t:"Atelier : respecter les joueurs sur le terrain",ar:"3/4"},
   {src:"img/hambourg-attestations.jpg",p:"hamb26",t:"La remise des attestations",ar:"3/4"},
@@ -832,11 +854,16 @@ var PHOTOS=[
   {src:"img/reze-2025-09.jpg",p:"reze25",t:"Restitution des travaux de groupe",ar:"4/3"},
   {src:"img/reze-2025-10.jpg",p:"reze25",t:"Un groupe présente son idée de projet",ar:"4/3"},
   {src:"img/reze-2025-11.jpg",p:"reze25",t:"Questions et réponses après chaque présentation",ar:"4/3"},
-  {src:"img/reze-2025-08.jpg",p:"reze25",t:"Dernières restitutions devant l'ensemble des participants",ar:"4/3"}
+  {src:"img/reze-2025-08.jpg",p:"reze25",t:"Dernières restitutions devant l'ensemble des participants",ar:"4/3"},
+  {src:"img/reze-2025-14.jpg",p:"reze25",t:"Atelier « Local resources » : les ressources du territoire",ar:"4/3"},
+  {src:"img/reze-2025-15.jpg",p:"reze25",t:"Le tableau des idées d'entreprises rurales",ar:"4/3"},
+  {src:"img/reze-2025-16.jpg",p:"reze25",t:"Les besoins locaux classés par thème",ar:"4/3"}
 ];
 var VIDEOS=[
   {src:"videos/activites/reze-2026-clip.mp4",poster:"videos/activites/reze-2026-clip.jpg",p:"reze26",t:"Le clip du projet",d:"Les participants présentent l'échange, pancarte à la main.",du:"0:45",w:9/16},
   {src:"videos/activites/reze-2026-women-in-business.mp4",poster:"videos/activites/reze-2026-women-in-business.jpg",p:"reze26",t:"Women in Business",d:"Une semaine d'ateliers en moins de trente secondes.",du:"0:27",w:9/16},
+  {src:"videos/activites/reze-2026-women-in-business-rencontre.mp4",poster:"videos/activites/reze-2026-women-in-business-rencontre.jpg",p:"reze26",t:"Women in Business : la rencontre",d:"Une professionnelle reçoit les participants dans son magasin et présente son métier.",du:"2:47",w:9/16},
+  {src:"videos/activites/reze-2026-jeu-de-rencontre.mp4",poster:"videos/activites/reze-2026-jeu-de-rencontre.jpg",p:"reze26",t:"Jeu de rencontre en plein air",d:"Un jeu pour briser la glace entre les délégations.",du:"0:26",w:16/9},
   {src:"videos/activites/reze-2026-micro-trottoir.mp4",poster:"videos/activites/reze-2026-micro-trottoir.jpg",p:"reze26",t:"Micro-trottoir à Nantes",d:"Les participants interrogent les passants dans la rue.",du:"14:26",w:16/9},
   {src:"videos/activites/reze-2026-interview.mp4",poster:"videos/activites/reze-2026-interview.jpg",p:"reze26",t:"Interview d'une professionnelle",d:"Une participante pose ses questions sur le métier et le parcours.",du:"1:32",w:16/9}
 ];

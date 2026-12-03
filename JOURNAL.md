@@ -2,6 +2,12 @@
 
 Entrées les plus récentes en haut. Chaque conversation ajoute une entrée à la fin de son travail.
 
+## 2026-12-03 — Bande des partenaires, photos et vidéos de Rezé
+- Rubrique Partenaires : bande défilante en continu (pause au survol) avec logo, nom et pays : Ayedara e.V. (Allemagne, Hambourg), ANKA Gençlik Derneği (Turquie), DISSO (Italie), Sahel Vision Deutschland e.V. (Allemagne), GiLE Foundation (Hongrie), Erasmus+ / Union européenne. Logos dans `brand/partenaires/`.
+- Logo Ayedara : aucun fichier fourni ; emblème reconstitué à partir de la banderole visible sur la photo de Hambourg. À remplacer par le fichier officiel dès réception.
+- Cascade « En images » : 7 photos ajoutées à Rezé 2026 (soirée interculturelle, Loire, Machines de l'île) et 3 photos de post-it à Rezé 2025 (ressources locales, idées d'entreprises rurales, besoins locaux).
+- Vidéos (Rezé 2026) : « Women in Business : la rencontre » (2:47, logo de l'application de montage masqué) et « Jeu de rencontre en plein air » (0:26).
+
 ## 2026-12-03 — Photos de Rezé, juin 2025
 - 13 photos de l'échange « Jeunes : développez votre esprit d'entreprise en milieu rural ! » (Rezé, juin 2025) : la première illustre ce projet dans le carrousel (à la place de l'aplat de couleur), toutes sont dans la cascade « En images » (projet « reze25 »), chacune avec sa légende.
 - Rattachement déduit du contenu des photos (banderole Cross Borders à Rezé, atelier « Mapping local needs », idées d'entrepreneuriat rural, tenue d'été) ; doublons écartés.
